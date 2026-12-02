@@ -1,0 +1,287 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F8F7F2;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-sand: #E7DDC8;
+  --bg-subtle: #F1EFE6;
+  --brand-forest: #174B3A;
+  --brand-primary: #28785A;
+  --brand-primary-hover: #1E5F47;
+  --brand-sage: #8FAF96;
+  --text-primary: #26332E;
+  --text-muted: #52635B;
+  --border-subtle: #DFD8C8;
+  --border-strong: #C5BCA8;
+  --ring: #28785A;
+  --status-warning: #D9A441;
+  --status-warning-bg: #FEF6E4;
+  --status-warning-text: #6D4B0C;
+  --status-danger: #C45D54;
+  --status-danger-bg: #FCECEB;
+  --status-danger-text: #8C2D25;
+  --status-success-bg: #E7F4ED;
+  --status-success-text: #174B3A;
+
+  /* Elevation */
+  --shadow-1: 0 1px 2px rgba(23, 75, 58, 0.06), 0 1px 3px rgba(23, 75, 58, 0.04);
+  --shadow-2: 0 6px 18px -4px rgba(23, 75, 58, 0.10), 0 2px 6px -2px rgba(23, 75, 58, 0.06);
+  --shadow-3: 0 20px 44px -10px rgba(16, 40, 31, 0.22), 0 8px 18px -6px rgba(16, 40, 31, 0.12);
+
+  /* Charts */
+  --chart-1: #174B3A;
+  --chart-2: #28785A;
+  --chart-3: #D9A441;
+  --chart-4: #C45D54;
+  --chart-5: #1D5E6B;
+  --chart-6: #7B8F7E;
+  --chart-grid: #E4DFD2;
+  --chart-axis: #52635B;
+  --chart-tooltip-bg: #FFFFFF;
+  --chart-tooltip-border: #DFD8C8;
+  --chart-tooltip-text: #26332E;
+
+  /* Species badges */
+  --sp-pig-bg: #FBECE9;
+  --sp-pig-fg: #A24139;
+  --sp-poultry-bg: #FEF4DF;
+  --sp-poultry-fg: #8E5B0B;
+  --sp-cattle-bg: #ECE7DD;
+  --sp-cattle-fg: #4E4234;
+  --sp-sheep-bg: #E9F1EB;
+  --sp-sheep-fg: #174B3A;
+  --sp-goat-bg: #F1ECE2;
+  --sp-goat-fg: #5B4D38;
+  --sp-fish-bg: #E5F2F4;
+  --sp-fish-fg: #1D5E6B;
+  --sp-custom-bg: #E7F2EC;
+  --sp-custom-fg: #28785A;
+
+  /* Habitat scene tokens */
+  --scene-sky-top: #F4EFE4;
+  --scene-sky-bottom: #FAF9F4;
+  --scene-aqua-top: #E0F1F4;
+  --scene-aqua-bottom: #F5FAFB;
+  --scene-pasture-top: #E6F2E9;
+  --scene-pasture-bottom: #F7FAF7;
+  --scene-quarantine-top: #FCECE9;
+  --scene-quarantine-bottom: #FAF7F5;
+  --scene-restricted-top: #EAE6DC;
+  --scene-restricted-bottom: #F5F2EA;
+  --scene-barn-wall: #FFFFFF;
+  --scene-barn-roof: #174B3A;
+  --scene-barn-litter: #E5DAC4;
+  --scene-water: #BCE2EA;
+  --scene-water-stroke: #1D5E6B;
+  --scene-grass: #8FAF96;
+  --scene-fence: #8C7A5B;
+  --scene-pill-bg: rgba(255, 255, 255, 0.92);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0E1713;
+  --bg-surface: #15221C;
+  --bg-elevated: #1C2D25;
+  --bg-sand: #23342C;
+  --bg-subtle: #1B2923;
+  --brand-forest: #9CC5A6;
+  --brand-primary: #399B75;
+  --brand-primary-hover: #47B087;
+  --brand-sage: #587D64;
+  --text-primary: #EEF4F0;
+  --text-muted: #A9BCB2;
+  --border-subtle: #273931;
+  --border-strong: #395146;
+  --ring: #47B087;
+  --status-warning: #E5B24E;
+  --status-warning-bg: #322713;
+  --status-warning-text: #F7D488;
+  --status-danger: #D9736A;
+  --status-danger-bg: #361C1A;
+  --status-danger-text: #F7ABA4;
+  --status-success-bg: #173629;
+  --status-success-text: #A2DBBA;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.30);
+  --shadow-2: 0 8px 20px -4px rgba(0, 0, 0, 0.42);
+  --shadow-3: 0 24px 48px -12px rgba(0, 0, 0, 0.62);
+
+  --chart-1: #5BC49B;
+  --chart-2: #399B75;
+  --chart-3: #E5B24E;
+  --chart-4: #E07E75;
+  --chart-5: #5BB8CA;
+  --chart-6: #9CC5A6;
+  --chart-grid: #273931;
+  --chart-axis: #A9BCB2;
+  --chart-tooltip-bg: #1C2D25;
+  --chart-tooltip-border: #395146;
+  --chart-tooltip-text: #EEF4F0;
+
+  --sp-pig-bg: #3A2220;
+  --sp-pig-fg: #F5ABA5;
+  --sp-poultry-bg: #382B14;
+  --sp-poultry-fg: #F4CC7B;
+  --sp-cattle-bg: #2B2620;
+  --sp-cattle-fg: #DFD1BC;
+  --sp-sheep-bg: #193126;
+  --sp-sheep-fg: #A3DBBC;
+  --sp-goat-bg: #2E2920;
+  --sp-goat-fg: #E2D5BE;
+  --sp-fish-bg: #172E34;
+  --sp-fish-fg: #8DD5E4;
+  --sp-custom-bg: #183429;
+  --sp-custom-fg: #87D5B3;
+
+  --scene-sky-top: #182620;
+  --scene-sky-bottom: #14201B;
+  --scene-aqua-top: #152B31;
+  --scene-aqua-bottom: #122126;
+  --scene-pasture-top: #172B21;
+  --scene-pasture-bottom: #13211A;
+  --scene-quarantine-top: #341D1B;
+  --scene-quarantine-bottom: #231615;
+  --scene-restricted-top: #232A26;
+  --scene-restricted-bottom: #181F1B;
+  --scene-barn-wall: #1F322A;
+  --scene-barn-roof: #2E6A52;
+  --scene-barn-litter: #383326;
+  --scene-water: #1F4A55;
+  --scene-water-stroke: #6EC4D6;
+  --scene-grass: #396C52;
+  --scene-fence: #7A6C54;
+  --scene-pill-bg: rgba(21, 34, 28, 0.92);
+}
+
+@layer base {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Smooth next-gen UI keyframes */
+@keyframes fermaFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fermaScaleIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fermaSheetUp {
+  from { opacity: 0.4; transform: translateY(100%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fermaToastIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes fermaShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes fermaOrbitSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fermaBreathe {
+  0%, 100% { transform: scale(1); box-shadow: 0 12px 30px -6px rgba(23, 75, 58, 0.45); }
+  50% { transform: scale(1.05); box-shadow: 0 18px 42px -4px rgba(57, 155, 117, 0.55); }
+}
+
+@keyframes fermaAuroraDrift {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.7; }
+  50% { transform: translate(18px, -16px) scale(1.08); opacity: 0.95; }
+}
+
+.ferma-orbit-slow {
+  animation: fermaOrbitSlow 22s linear infinite;
+}
+
+.ferma-breathe {
+  animation: fermaBreathe 3.4s ease-in-out infinite;
+}
+
+.ferma-aurora-blob {
+  animation: fermaAuroraDrift 9s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fermaFadeIn 220ms ease-out;
+}
+
+.ferma-overlay-anim[data-state="open"] {
+  animation: fermaFadeIn 160ms ease-out;
+}
+
+.ferma-modal-anim[data-state="open"] {
+  animation: fermaSheetUp 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 640px) {
+  .ferma-modal-anim[data-state="open"] {
+    animation: fermaScaleIn 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+.ferma-toast-anim {
+  animation: fermaToastIn 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ferma-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-subtle) 25%,
+    var(--bg-sand) 50%,
+    var(--bg-subtle) 75%
+  );
+  background-size: 200% 100%;
+  animation: fermaShimmer 1.5s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

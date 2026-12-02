@@ -1,0 +1,10 @@
+[build]
+  command = "node scripts/bundle-migrations.mjs && npm run build && node scripts/deref-next-symlinks.mjs"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  FERMAONE_NETLIFY_BUILD = "true"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

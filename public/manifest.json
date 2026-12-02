@@ -1,0 +1,17 @@
+{
+  "name": "FermaOne — Gestion de ferme & d'élevage",
+  "short_name": "FermaOne",
+  "description": "Plateforme intelligente de gestion d'élevage, tâches terrain, stocks QR et finances agricoles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F2",
+  "theme_color": "#174B3A",
+  "icons": [
+    {
+      "src": "/brand/fermaone-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
