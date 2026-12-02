@@ -10,6 +10,7 @@
 
 <p>
   <a href="https://fermaone-app.netlify.app"><img src="https://img.shields.io/badge/Live_App-fermaone--app.netlify.app-14532D?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Live Production App" /></a>
+  <a href="https://github.com/Trevqoo/fermaone/actions/workflows/ci.yml"><img src="https://github.com/Trevqoo/fermaone/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
   <img src="https://img.shields.io/badge/Security-PostgreSQL_RLS_+_TOTP_MFA-0F172A?style=for-the-badge" alt="PostgreSQL RLS + MFA" />
   <img src="https://img.shields.io/badge/Languages-FR%20|%20EN-15803D?style=for-the-badge" alt="FR EN" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge" alt="MIT License" /></a>
